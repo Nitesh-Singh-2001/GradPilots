@@ -1,0 +1,134 @@
+[
+    {
+        "id": "1",
+        "title": "Global Excellence Scholarship",
+        "country": "UK",
+        "stream": "STEM",
+        "level": "PG",
+        "amount": 25000,
+        "isFullFunding": false,
+        "deadline": "2026-05-15",
+        "deadlineMonth": "May"
+    },
+    {
+        "id": "2",
+        "title": "Presidential Fellowship",
+        "country": "USA",
+        "stream": "Business",
+        "level": "PhD",
+        "amount": 50000,
+        "isFullFunding": true,
+        "deadline": "2026-08-01",
+        "deadlineMonth": "Aug"
+    },
+    {
+        "id": "3",
+        "title": "Innovators in Tech Grant",
+        "country": "Canada",
+        "stream": "STEM",
+        "level": "UG",
+        "amount": 10000,
+        "isFullFunding": false,
+        "deadline": "2026-04-30",
+        "deadlineMonth": "Apr"
+    },
+    {
+        "id": "4",
+        "title": "International Relations Award",
+        "country": "France",
+        "stream": "IR",
+        "level": "PG",
+        "amount": 15000,
+        "isFullFunding": false,
+        "deadline": "2026-06-12",
+        "deadlineMonth": "Jun"
+    },
+    {
+        "id": "5",
+        "title": "Legal Scholars Program",
+        "country": "Germany",
+        "stream": "Law",
+        "level": "PG",
+        "amount": 20000,
+        "isFullFunding": false,
+        "deadline": "2026-07-20",
+        "deadlineMonth": "Jul"
+    },
+    {
+        "id": "6",
+        "title": "Future Leaders Scholarship",
+        "country": "USA",
+        "stream": "Business",
+        "level": "UG",
+        "amount": 40000,
+        "isFullFunding": true,
+        "deadline": "2026-10-15",
+        "deadlineMonth": "Oct"
+    },
+    {
+        "id": "7",
+        "title": "STEM Pioneer Grant",
+        "country": "Germany",
+        "stream": "STEM",
+        "level": "PhD",
+        "amount": 30000,
+        "isFullFunding": false,
+        "deadline": "2026-05-30",
+        "deadlineMonth": "May"
+    },
+    {
+        "id": "8",
+        "title": "Global Diplomat Scholarship",
+        "country": "UK",
+        "stream": "IR",
+        "level": "UG",
+        "amount": 12000,
+        "isFullFunding": false,
+        "deadline": "2026-09-01",
+        "deadlineMonth": "Sep"
+    },
+    {
+        "id": "9",
+        "title": "Canadian Excellence Award",
+        "country": "Canada",
+        "stream": "Law",
+        "level": "PhD",
+        "amount": 35000,
+        "isFullFunding": true,
+        "deadline": "2026-11-30",
+        "deadlineMonth": "Nov"
+    },
+    {
+        "id": "10",
+        "title": "Tech Visionary Fellowship",
+        "country": "USA",
+        "stream": "STEM",
+        "level": "PG",
+        "amount": 45000,
+        "isFullFunding": true,
+        "deadline": "2026-04-15",
+        "deadlineMonth": "Apr"
+    },
+    {
+        "id": "11",
+        "title": "European Business Leaders",
+        "country": "France",
+        "stream": "Business",
+        "level": "PG",
+        "amount": 18000,
+        "isFullFunding": false,
+        "deadline": "2026-07-05",
+        "deadlineMonth": "Jul"
+    },
+    {
+        "id": "12",
+        "title": "Justice & Rights Scholarship",
+        "country": "UK",
+        "stream": "Law",
+        "level": "UG",
+        "amount": 8000,
+        "isFullFunding": false,
+        "deadline": "2026-06-25",
+        "deadlineMonth": "Jun"
+    }
+]
